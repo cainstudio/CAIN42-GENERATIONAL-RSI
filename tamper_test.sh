@@ -11,7 +11,7 @@ import json; from genreg import *
 r=Registry.load('registry.jsonl'); e=r.ev[-1]; e['body']['labels']['RSI-IMPROVEMENT-QUALIFIED']='x'; e.pop('hash'); e['hash']=H(e); r.save()\"" "$R"
 try "a failed hypothesis marked as supported" "python3 -c \"
 import json; E=json.load(open('experiments.json')); next(h for e in E for h in e['hypotheses'] if h['id']=='CIE1-T9')['outcome']='SUPPORTED'; json.dump(E,open('experiments.json','w'))\"" "$X"
-try "a score shown for a test that is still running" "python3 -c \"
-import json; E=json.load(open('experiments.json')); next(h for e in E for h in e['hypotheses'] if h['id']=='IMP1-P1')['points']=3; json.dump(E,open('experiments.json','w'))\"" "$X"
+try "a narrow miss rounded up to a pass" "python3 -c \"
+import json; E=json.load(open('experiments.json')); next(h for e in E for h in e['hypotheses'] if h['id']=='IMP1-P1')['outcome']='SUPPORTED'; json.dump(E,open('experiments.json','w'))\"" "$X"
 try "a solved count changed in the data" "sed -i '3s/\t34\t/\t54\t/' data/cie1.tsv" "sha256sum --quiet -c SHA256SUMS"
 echo "$ok of $n caught"; [ $ok = $n ]

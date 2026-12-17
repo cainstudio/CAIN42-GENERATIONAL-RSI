@@ -37,6 +37,11 @@ class Tests(unittest.TestCase):
         h=s.r.ev[1]['hash']; s.r.measure('b',dict(better_than_rival=T()),['e']); s.assertNotIn('REPRODUCED',s.r.current('b')); s.r.relabel('b'); s.assertIn('REPRODUCED',s.r.current('b'))
         s.assertEqual(h,s.r.ev[1]['hash']); s.assertEqual(s.r.problems(),[]); s.refuse(s.r.measure,'b',dict(better_than_rival=T()),['e']); s.refuse(s.r.measure,'b',dict(x=1),[])
     def test_typed_relabel_is_caught(s): s.r.add('relabel',dict(id='b',rules=2,labels={'RSI-IMPROVEMENT-QUALIFIED':'trust me'})); s.assertTrue(s.r.problems())
+    def test_beating_the_original_is_not_enough(s):
+        import genreg
+        b=Registry.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),'registry.jsonl')).gens()['IMP1-g8']['body']; L=genreg.labels2(b)
+        for x in ('RSI-IMPROVEMENT-QUALIFIED','META-IMPROVEMENT-QUALIFIED','TRANSFER-QUALIFIED','REPRODUCED'): s.assertNotIn(x,L)
+        s.assertIn('RESCORED',L); p=dict(b['planned']); p['improving_itself_was_the_reason']=dict(p['new_kinds_in_the_same_family_of_worlds']); s.assertIn('RSI-IMPROVEMENT-QUALIFIED',genreg.labels2(dict(b,planned=p)))
     def test_save_and_load(s):
         f=tempfile.mktemp(); s.r.path=f; s.r.save(); s.assertEqual(Registry.load(f).problems(),[]); os.unlink(f)
 if __name__=='__main__': unittest.main()

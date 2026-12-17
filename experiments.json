@@ -491,8 +491,8 @@
   "id": "IMPROVER-1",
   "question": "Does an improver that improved itself make better improvers?",
   "repository": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
-  "commit": "beeec93",
-  "state": "RUNNING",
+  "commit": "5edeed7dc8802a0d29bd60e9eb6979c4b904d08e",
+  "state": "COMPLETE",
   "seeds": "24 new lineages",
   "baseline": "The original improver, from the same start and with the same compute",
   "protected": "Sealed task kinds",
@@ -503,49 +503,169 @@
     "id": "IMP1-P1",
     "says": "The evolved improver makes better improvers",
     "predicted": "fail",
-    "outcome": "RUNNING"
+    "pass_mark": 1.0,
+    "points": 0.9992,
+    "ci": [
+     0.27,
+     1.7
+    ],
+    "p": 0.0134,
+    "second_scoring": {
+     "points": 1.31,
+     "ci": [
+      0.51,
+      2.12
+     ],
+     "p": 0.004
+    },
+    "outcome": "NOT SUPPORTED"
    },
    {
     "id": "IMP1-P2",
     "says": "Improving itself is what mattered",
     "predicted": "fail",
-    "outcome": "RUNNING"
+    "pass_mark": 0.5,
+    "points": -0.69,
+    "ci": [
+     -1.56,
+     0.17
+    ],
+    "p": 0.9335,
+    "second_scoring": {
+     "points": -0.51,
+     "ci": [
+      -1.43,
+      0.41
+     ],
+     "p": 0.8487
+    },
+    "outcome": "NOT SUPPORTED"
    },
    {
     "id": "IMP1-S1",
     "says": "It is better at improving solvers",
     "predicted": "pass",
-    "outcome": "RUNNING"
+    "pass_mark": 1.0,
+    "points": 4.36,
+    "ci": [
+     3.23,
+     5.46
+    ],
+    "p": 0.0001,
+    "second_scoring": {
+     "points": 5.13,
+     "ci": [
+      4.02,
+      6.26
+     ],
+     "p": 0.0001
+    },
+    "outcome": "SUPPORTED"
    },
    {
     "id": "IMP1-S2",
     "says": "So it is on sealed kinds of task",
     "predicted": "pass",
-    "outcome": "RUNNING"
+    "pass_mark": 1.0,
+    "points": 4.15,
+    "ci": [
+     3.28,
+     4.99
+    ],
+    "p": 0.0001,
+    "second_scoring": {
+     "points": 4.07,
+     "ci": [
+      3.23,
+      4.92
+     ],
+     "p": 0.0001
+    },
+    "outcome": "SUPPORTED"
    },
    {
     "id": "IMP1-S3",
     "says": "The improvers it makes are better on sealed kinds",
     "predicted": "fail",
-    "outcome": "RUNNING"
+    "pass_mark": 0.5,
+    "points": 0.77,
+    "ci": [
+     0.1,
+     1.42
+    ],
+    "p": 0.072,
+    "second_scoring": {
+     "points": 0.83,
+     "ci": [
+      0.16,
+      1.49
+     ],
+     "p": 0.0488
+    },
+    "outcome": "NOT SUPPORTED"
    },
    {
     "id": "IMP1-S4",
     "says": "Improving itself beats being improved by the original",
     "predicted": "unsure",
-    "outcome": "RUNNING"
+    "pass_mark": 0.5,
+    "points": -0.15,
+    "ci": [
+     -1.5,
+     1.23
+    ],
+    "p": 1.0,
+    "second_scoring": {
+     "points": 0.36,
+     "ci": [
+      -1.01,
+      1.8
+     ],
+     "p": 0.6199
+    },
+    "outcome": "NOT SUPPORTED"
    },
    {
     "id": "IMP1-S5",
     "says": "Later generations still add",
     "predicted": "fail",
-    "outcome": "RUNNING"
+    "pass_mark": 0.5,
+    "points": 0.53,
+    "ci": [
+     0.05,
+     1.03
+    ],
+    "p": 0.0721,
+    "second_scoring": {
+     "points": 0.65,
+     "ci": [
+      0.11,
+      1.21
+     ],
+     "p": 0.0488
+    },
+    "outcome": "NOT SUPPORTED"
    },
    {
     "id": "IMP1-S6",
     "says": "It beats the original given all the compute",
     "predicted": "fail",
-    "outcome": "RUNNING"
+    "pass_mark": 0.0,
+    "points": -0.18,
+    "ci": [
+     -1.44,
+     1.06
+    ],
+    "p": 1.0,
+    "second_scoring": {
+     "points": 0.24,
+     "ci": [
+      -1.07,
+      1.57
+     ],
+     "p": 0.6199
+    },
+    "outcome": "NOT SUPPORTED"
    }
   ]
  },
@@ -569,6 +689,14 @@
   "repository": null,
   "commit": null,
   "state": "IMPLEMENTED, DEVELOPMENT ONLY, NO RESULT",
+  "hypotheses": []
+ },
+ {
+  "id": "CHECKED-ROUNDS",
+  "question": "Do short rounds, each checked before it is kept, explain the gain seen in IMPROVER-1?",
+  "repository": null,
+  "commit": null,
+  "state": "DEVELOPMENT ONLY, NO RESULT",
   "hypotheses": []
  }
 ]

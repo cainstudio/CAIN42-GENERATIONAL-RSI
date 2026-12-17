@@ -6,7 +6,7 @@ python3 -B test_genreg.py 2>&1 | tail -1
 python3 -B genreg.py verify registry.jsonl || e=1
 python3 -B check_experiments.py || e=1
 python3 -B build.py "$T" > /dev/null
-head -n "$(wc -l < "$T/registry.jsonl")" registry.jsonl | cmp - "$T/registry.jsonl" && echo "CIE-1 entries: rebuilt exactly" || e=1
+head -n "$(wc -l < "$T/registry.jsonl")" registry.jsonl | cmp - "$T/registry.jsonl" && echo "registry: rebuilt exactly" || e=1
 cmp docs/index.html "$T/docs/index.html" && echo "dashboard: rebuilt exactly" || e=1
 [ -n "$1" ] && { python3 -B extract.py "$1" | cmp - data/cie1.tsv && echo "extract from raw files: identical" || e=1; }
 [ $e = 0 ] && echo PASS || echo FAIL; exit $e

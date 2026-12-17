@@ -13,7 +13,7 @@ for e in E:
         if o=='RUNNING' and ('points' in h or 'COMPLETE' in e['state']): bad.append(h['id']+': a running test shows a score')
         if h.get('ci') and h.get('pass_mark') is not None:
             # a "loses less than X" test or a "no harm" test has a negative pass mark and is judged on the interval
-            m=h['pass_mark']; meets=h['ci'][0]>m if m<0 else h['ci'][0]>0 and h['points']>=m
+            m=h['pass_mark']; fit=lambda x:(x['ci'][0]>m if m<0 else x['ci'][0]>0 and x['points']>=m) and x.get('p',0)<.05; meets=fit(h) and ('second_scoring' not in h or fit(h['second_scoring']))
             if h['id']!='LOOP-T6' and meets!=(o=='SUPPORTED'): bad.append(h['id']+': outcome does not follow from the numbers')
         if o in ('SUPPORTED','NOT SUPPORTED') and h.get('predicted'):
             if h['predicted']=='unsure': unsure+=1

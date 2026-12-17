@@ -40,12 +40,18 @@ def labels2(e,extra=()):
     c=e['checkpoint']
     if isinstance(c,dict) and c.get('commit'): out['IMPLEMENTED']='code at commit '+c['commit'][:10]
     if isinstance(e['axis_a'],dict): out['EXPERIMENTAL']='axis A measured'
+    elif isinstance(e['axis_b'],dict): out['EXPERIMENTAL']='axis B measured'
     good=lambda t:ok(t) and t['plan_public_before_run'] and t['fresh_seeds'] and t['passed_its_bar'] and bool(t.get('evidence') or e['evidence'])
     won={k:p[k] for k in NEEDS.values() if good(p.get(k))}
     for k in ('editor_beats_original_from_same_start','improver_better_at_improving_improvers'):
         if k in won and won[k].get('scored_by') in (None,'',e['author']): del won[k]
     say=lambda t:f"{t.get('test','planned test')}, covering {t.get('covers','this generation')}"
-    if won: out['REPRODUCED']='passed on fresh seeds: '+say(next(iter(won.values())))
+    # Stricter since IMPROVER-1 (17 December 2026): beating the original is not enough. A second planned test must show that improving ITSELF was the reason.
+    if not good(p.get('improving_itself_was_the_reason')): won.pop('editor_beats_original_from_same_start',None)
+    # A second program that only rescored the recorded results did not repeat the run
+    repeated=[t for t in won.values() if 'second_scoring' not in t]
+    if repeated: out['REPRODUCED']='passed on fresh seeds: '+say(repeated[0])
+    elif won: out['RESCORED']='a second program confirmed the scores, the run was not repeated: '+say(next(iter(won.values())))
     for l,k in NEEDS.items():
         if k in won: out[l]=say(won[k])
     if {'RSI-IMPROVEMENT-QUALIFIED','INHERITANCE-QUALIFIED'}<=set(out) and p.get('successive_generations_better_on_both_axes',0)>=3: out['COMPOUNDING-QUALIFIED']='better on both axes three generations in a row'
@@ -131,7 +137,7 @@ def main(a):
     if P: print(*P,sep='\n'); print('FAIL'); return 1
     if c=='verify': print(len(r.gens()),'generations,',len(r.ev),'events, last hash',r.ev[-1]['hash']); print('trusted:',r.trusted() or 'none'); print('PASS')
     elif c=='show':
-        for i,e in r.gens().items(): b=e['body']; x=b['axis_a']; print(f"{i:16} parent {b['parent'] or '-':16} solves {x['score'] if isinstance(x,dict) else x}% | improving: {'measured' if isinstance(b['axis_b'],dict) else NM} | {', '.join(r.current(i))}")
+        for i,e in r.gens().items(): b=e['body']; x=b['axis_a']; print(f"{i:16} parent {b['parent'] or '-':16} solves {str(x['score'])+'%' if isinstance(x,dict) else NM} | improving: {'measured' if isinstance(b['axis_b'],dict) else NM} | {', '.join(r.current(i))}")
     elif c=='compare':
         x,y=(r.gens()[i]['body'] for i in a[2:4])
         for k in ('axis_a','axis_b','inherited','cost','labels'): print(k,'\n ',json.dumps(x[k],ensure_ascii=False),'\n ',json.dumps(y[k],ensure_ascii=False))

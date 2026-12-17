@@ -18,6 +18,6 @@
 | 12. What helped most? | Inheriting finished inventions alone gave +10.0 (T6), in a separate comparison |
 | 13. What failed? | Inheriting trust in the learning methods (T9); learning when tasks share nothing (T11); inheriting to find something brand new (T12, -7.4) |
 | 14. What blocked generalisation? | Probably old inventions still taking up search after the rules changed (not tested separately). Inheritance stopped paying back from generation 5 with one change a generation, and at once when everything changed |
-| 15. What should come next? | Test axis B: let a parent's improver and a child's improver work on the same start with equal compute. IMPROVER-1 is the first such test |
+| 15. What should come next? | Test axis B: let a parent's improver and a child's improver work on the same start with equal compute. IMPROVER-1 was the first: the child was better, but improving itself was not the reason. Next: short checked rounds as an idea of their own, and a stronger starting improver |
 
 See also [learning cost](LEARNING_COST.md) and [all hypotheses](experiments.json).

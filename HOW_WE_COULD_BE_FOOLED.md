@@ -13,7 +13,7 @@ A passing verifier shows that files are unchanged and numbers add up. It does no
 | Harmful inheritance | Measured: -2.6 points when everything changes | Not prevented yet |
 | False novelty | Inventions are compared with the hidden rules. Only 418 of 1,902 match a whole one | |
 | Perfect in development, poor in the real test | Most of CIE-1's final results were close to development (inheritance: +13.3, then +12.9) | It happened in RSI-LINEAGE-1: [1.000 in development, 0.125 protected](https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14) |
-| Better improver, or just more compute? | Not tested in CIE-1 | IMPROVER-1 compares at matched compute |
+| Better improver, or just more compute? | Not tested in CIE-1 | In IMPROVER-1 the original with all the compute did as well at making improvers (-0.2 and +0.2 points) |
 | Grading your own work | Scored again by a separate AI session | No outside person has rerun it |
 
 ## The ten controls, and where each one exists
@@ -25,7 +25,7 @@ A passing verifier shows that files are unchanged and numbers add up. It does no
 | Adaptive inheritance | CIE-1, full engine (`EVO2`) |
 | Evolved without inheritance | CIE-1 (`EVOF`) |
 | Evolved with inheritance | CIE-1 (`EVO2`) |
-| Original improver | IMPROVER-1, running |
-| Evolved improver | IMPROVER-1, running |
+| Original improver | Done in IMPROVER-1 |
+| Evolved improver | Done in IMPROVER-1 |
 | Made by a person | Missing. IMPROVER-1 has a hand-written one, but an AI agent wrote it |
-| Random or ordinary search | IMPROVER-1, running |
+| Random or ordinary search | In IMPROVER-1, without a verdict: at making improvers, the evolved improver was not clearly better than blind random search |

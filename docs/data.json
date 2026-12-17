@@ -1251,6 +1251,245 @@
    }
   }
  },
+ "improver": {
+  "tests": [
+   [
+    "S1",
+    {
+     "points": 4.36,
+     "ci": [
+      3.23,
+      5.46
+     ],
+     "pass_mark": 1.0,
+     "p": 0.0001,
+     "outcome": "SUPPORTED"
+    },
+    {
+     "points": 5.13,
+     "ci": [
+      4.02,
+      6.26
+     ],
+     "pass_mark": 1.0,
+     "p": 0.0001,
+     "outcome": "SUPPORTED"
+    }
+   ],
+   [
+    "S2",
+    {
+     "points": 4.15,
+     "ci": [
+      3.28,
+      4.99
+     ],
+     "pass_mark": 1.0,
+     "p": 0.0001,
+     "outcome": "SUPPORTED"
+    },
+    {
+     "points": 4.07,
+     "ci": [
+      3.23,
+      4.92
+     ],
+     "pass_mark": 1.0,
+     "p": 0.0001,
+     "outcome": "SUPPORTED"
+    }
+   ],
+   [
+    "P1",
+    {
+     "points": 0.9992,
+     "ci": [
+      0.27,
+      1.7
+     ],
+     "pass_mark": 1.0,
+     "p": 0.0134,
+     "outcome": "NOT SUPPORTED"
+    },
+    {
+     "points": 1.31,
+     "ci": [
+      0.51,
+      2.12
+     ],
+     "pass_mark": 1.0,
+     "p": 0.004,
+     "outcome": "SUPPORTED"
+    }
+   ],
+   [
+    "P2",
+    {
+     "points": -0.69,
+     "ci": [
+      -1.56,
+      0.17
+     ],
+     "pass_mark": 0.5,
+     "p": 0.9335,
+     "outcome": "NOT SUPPORTED"
+    },
+    {
+     "points": -0.51,
+     "ci": [
+      -1.43,
+      0.41
+     ],
+     "pass_mark": 0.5,
+     "p": 0.8487,
+     "outcome": "NOT SUPPORTED"
+    }
+   ],
+   [
+    "S4",
+    {
+     "points": -0.15,
+     "ci": [
+      -1.5,
+      1.23
+     ],
+     "pass_mark": 0.5,
+     "p": 1.0,
+     "outcome": "NOT SUPPORTED"
+    },
+    {
+     "points": 0.36,
+     "ci": [
+      -1.01,
+      1.8
+     ],
+     "pass_mark": 0.5,
+     "p": 0.6199,
+     "outcome": "NOT SUPPORTED"
+    }
+   ],
+   [
+    "S5",
+    {
+     "points": 0.53,
+     "ci": [
+      0.05,
+      1.03
+     ],
+     "pass_mark": 0.5,
+     "p": 0.0721,
+     "outcome": "NOT SUPPORTED"
+    },
+    {
+     "points": 0.65,
+     "ci": [
+      0.11,
+      1.21
+     ],
+     "pass_mark": 0.5,
+     "p": 0.0488,
+     "outcome": "SUPPORTED"
+    }
+   ],
+   [
+    "S6",
+    {
+     "points": -0.18,
+     "ci": [
+      -1.44,
+      1.06
+     ],
+     "pass_mark": 0.0,
+     "p": 1.0,
+     "outcome": "NOT SUPPORTED"
+    },
+    {
+     "points": 0.24,
+     "ci": [
+      -1.07,
+      1.57
+     ],
+     "pass_mark": 0.0,
+     "p": 0.6199,
+     "outcome": "NOT SUPPORTED"
+    }
+   ]
+  ],
+  "scores": {
+   "I0": {
+    "practised": 6.1,
+    "sealed": 36.31
+   },
+   "HAND": {
+    "practised": 9.31,
+    "sealed": 35.91
+   },
+   "A1": {
+    "practised": 6.56,
+    "sealed": 36.74
+   },
+   "A2": {
+    "practised": 7.13,
+    "sealed": 37.32
+   },
+   "F2": {
+    "practised": 7.43,
+    "sealed": 37.49
+   },
+   "A3": {
+    "practised": 7.39,
+    "sealed": 37.8
+   },
+   "F3": {
+    "practised": 7.99,
+    "sealed": 38.53
+   },
+   "A4": {
+    "practised": 8.58,
+    "sealed": 38.93
+   },
+   "F4": {
+    "practised": 8.63,
+    "sealed": 39.05
+   },
+   "A5": {
+    "practised": 9.24,
+    "sealed": 39.34
+   },
+   "F5": {
+    "practised": 9.21,
+    "sealed": 39.62
+   },
+   "A6": {
+    "practised": 9.6,
+    "sealed": 39.91
+   },
+   "F6": {
+    "practised": 9.76,
+    "sealed": 40.1
+   },
+   "A7": {
+    "practised": 10.17,
+    "sealed": 40.25
+   },
+   "F7": {
+    "practised": 10.07,
+    "sealed": 40.22
+   },
+   "A8": {
+    "practised": 10.46,
+    "sealed": 40.45
+   },
+   "F8": {
+    "practised": 10.61,
+    "sealed": 40.65
+   },
+   "LONG": {
+    "practised": 8.05,
+    "sealed": 38.19
+   }
+  }
+ },
  "experiments": [
   {
    "id": "CIE-1",
@@ -1504,63 +1743,63 @@
   {
    "id": "IMPROVER-1",
    "q": "Does an improver that improved itself make better improvers?",
-   "state": "RUNNING",
+   "state": "COMPLETE",
    "repo": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
    "h": [
     [
      "P1",
      "The evolved improver makes better improvers",
-     "RUNNING",
-     null,
+     "NOT SUPPORTED",
+     0.9992,
      "fail"
     ],
     [
      "P2",
      "Improving itself is what mattered",
-     "RUNNING",
-     null,
+     "NOT SUPPORTED",
+     -0.69,
      "fail"
     ],
     [
      "S1",
      "It is better at improving solvers",
-     "RUNNING",
-     null,
+     "SUPPORTED",
+     4.36,
      "pass"
     ],
     [
      "S2",
      "So it is on sealed kinds of task",
-     "RUNNING",
-     null,
+     "SUPPORTED",
+     4.15,
      "pass"
     ],
     [
      "S3",
      "The improvers it makes are better on sealed kinds",
-     "RUNNING",
-     null,
+     "NOT SUPPORTED",
+     0.77,
      "fail"
     ],
     [
      "S4",
      "Improving itself beats being improved by the original",
-     "RUNNING",
-     null,
+     "NOT SUPPORTED",
+     -0.15,
      "unsure"
     ],
     [
      "S5",
      "Later generations still add",
-     "RUNNING",
-     null,
+     "NOT SUPPORTED",
+     0.53,
      "fail"
     ],
     [
      "S6",
      "It beats the original given all the compute",
-     "RUNNING",
-     null,
+     "NOT SUPPORTED",
+     -0.18,
      "fail"
     ]
    ]
@@ -1576,6 +1815,13 @@
    "id": "AXIS-B-HARNESS",
    "q": "From the same start, does a child generation improve a system better than its parent does?",
    "state": "IMPLEMENTED, DEVELOPMENT ONLY, NO RESULT",
+   "repo": null,
+   "h": []
+  },
+  {
+   "id": "CHECKED-ROUNDS",
+   "q": "Do short rounds, each checked before it is kept, explain the gain seen in IMPROVER-1?",
+   "state": "DEVELOPMENT ONLY, NO RESULT",
    "repo": null,
    "h": []
   }
