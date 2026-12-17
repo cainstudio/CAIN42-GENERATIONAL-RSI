@@ -1,0 +1,1185 @@
+{
+ "SAME": {
+  "name": "The world stays the same",
+  "gens": [
+   {
+    "id": "CIE1-SAME-g0",
+    "g": 0,
+    "score": 13.1,
+    "rival": 13.5,
+    "never": 7.3,
+    "step": null,
+    "verdict": null,
+    "vs": {
+     "points": -0.42,
+     "ci": [
+      -1.29,
+      0.46
+     ],
+     "better_in": 20,
+     "of": 48,
+     "work_vs_rival": 26
+    },
+    "inh": 0.0,
+    "new": 1.7,
+    "work": 10648,
+    "learn": 72,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g1",
+    "g": 1,
+    "score": 20.1,
+    "rival": 13.2,
+    "never": 7.5,
+    "step": {
+     "points": 7.04,
+     "ci": [
+      5.85,
+      8.16
+     ],
+     "better_in": 45,
+     "of": 48
+    },
+    "verdict": "better than parent",
+    "vs": {
+     "points": 6.99,
+     "ci": [
+      5.27,
+      8.67
+     ],
+     "better_in": 42,
+     "of": 48,
+     "work_vs_rival": -603
+    },
+    "inh": 1.6,
+    "new": 1.9,
+    "work": 10005,
+    "learn": 130,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL",
+     "REPRODUCED"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g2",
+    "g": 2,
+    "score": 23.2,
+    "rival": 13.5,
+    "never": 7.5,
+    "step": {
+     "points": 3.09,
+     "ci": [
+      1.62,
+      4.68
+     ],
+     "better_in": 32,
+     "of": 48
+    },
+    "verdict": "better than parent",
+    "vs": {
+     "points": 9.77,
+     "ci": [
+      8.1,
+      11.51
+     ],
+     "better_in": 46,
+     "of": 48,
+     "work_vs_rival": -752
+    },
+    "inh": 3.2,
+    "new": 1.1,
+    "work": 9853,
+    "learn": 198,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g3",
+    "g": 3,
+    "score": 24.4,
+    "rival": 12.6,
+    "never": 7.0,
+    "step": {
+     "points": 1.19,
+     "ci": [
+      -0.03,
+      2.36
+     ],
+     "better_in": 27,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 11.82,
+     "ci": [
+      10.29,
+      13.43
+     ],
+     "better_in": 48,
+     "of": 48,
+     "work_vs_rival": -891
+    },
+    "inh": 4.1,
+    "new": 0.6,
+    "work": 9750,
+    "learn": 278,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g4",
+    "g": 4,
+    "score": 27.6,
+    "rival": 13.2,
+    "never": 7.3,
+    "step": {
+     "points": 3.14,
+     "ci": [
+      1.72,
+      4.58
+     ],
+     "better_in": 33,
+     "of": 48
+    },
+    "verdict": "better than parent",
+    "vs": {
+     "points": 14.41,
+     "ci": [
+      12.56,
+      16.27
+     ],
+     "better_in": 47,
+     "of": 48,
+     "work_vs_rival": -1024
+    },
+    "inh": 4.5,
+    "new": 0.6,
+    "work": 9631,
+    "learn": 360,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g5",
+    "g": 5,
+    "score": 28.1,
+    "rival": 13.2,
+    "never": 7.3,
+    "step": {
+     "points": 0.57,
+     "ci": [
+      -0.62,
+      1.71
+     ],
+     "better_in": 25,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 14.97,
+     "ci": [
+      13.14,
+      16.85
+     ],
+     "better_in": 48,
+     "of": 48,
+     "work_vs_rival": -1012
+    },
+    "inh": 4.8,
+    "new": 0.6,
+    "work": 9599,
+    "learn": 454,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g6",
+    "g": 6,
+    "score": 29.0,
+    "rival": 13.7,
+    "never": 6.9,
+    "step": {
+     "points": 0.82,
+     "ci": [
+      -0.49,
+      2.18
+     ],
+     "better_in": 32,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 15.25,
+     "ci": [
+      13.29,
+      17.28
+     ],
+     "better_in": 48,
+     "of": 48,
+     "work_vs_rival": -886
+    },
+    "inh": 5.1,
+    "new": 0.4,
+    "work": 9693,
+    "learn": 548,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SAME-g7",
+    "g": 7,
+    "score": 30.4,
+    "rival": 13.3,
+    "never": 7.1,
+    "step": {
+     "points": 1.42,
+     "ci": [
+      0.09,
+      2.71
+     ],
+     "better_in": 29,
+     "of": 48
+    },
+    "verdict": "better than parent",
+    "vs": {
+     "points": 17.04,
+     "ci": [
+      15.0,
+      19.04
+     ],
+     "better_in": 47,
+     "of": 48,
+     "work_vs_rival": -887
+    },
+    "inh": 5.4,
+    "new": 0.3,
+    "work": 9687,
+    "learn": 643,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL",
+     "REPRODUCED",
+     "INHERITANCE-QUALIFIED"
+    ]
+   }
+  ],
+  "late_minus_early": {
+   "points": -2.84,
+   "ci": [
+    -3.43,
+    -2.26
+   ],
+   "better_in": 4,
+   "of": 48
+  },
+  "total": {
+   "points": 17.27,
+   "ci": [
+    15.42,
+    19.17
+   ],
+   "better_in": 47,
+   "of": 48
+  }
+ },
+ "DRIFT": {
+  "name": "One hidden rule is replaced each generation",
+  "gens": [
+   {
+    "id": "CIE1-DRIFT-g0",
+    "g": 0,
+    "score": 13.7,
+    "rival": 13.7,
+    "never": 8.4,
+    "step": null,
+    "verdict": null,
+    "vs": {
+     "points": 0.0,
+     "ci": [
+      -0.94,
+      0.93
+     ],
+     "better_in": 19,
+     "of": 48,
+     "work_vs_rival": 68
+    },
+    "inh": 0.0,
+    "new": 1.8,
+    "work": 10613,
+    "learn": 72,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g1",
+    "g": 1,
+    "score": 17.4,
+    "rival": 13.1,
+    "never": 7.7,
+    "step": {
+     "points": 3.7,
+     "ci": [
+      2.24,
+      5.16
+     ],
+     "better_in": 35,
+     "of": 48
+    },
+    "verdict": "better than parent",
+    "vs": {
+     "points": 4.32,
+     "ci": [
+      3.03,
+      5.64
+     ],
+     "better_in": 37,
+     "of": 48,
+     "work_vs_rival": -341
+    },
+    "inh": 1.6,
+    "new": 1.6,
+    "work": 10317,
+    "learn": 127,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g2",
+    "g": 2,
+    "score": 17.5,
+    "rival": 12.6,
+    "never": 7.4,
+    "step": {
+     "points": 0.09,
+     "ci": [
+      -1.4,
+      1.57
+     ],
+     "better_in": 24,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 4.85,
+     "ci": [
+      3.26,
+      6.46
+     ],
+     "better_in": 37,
+     "of": 48,
+     "work_vs_rival": -365
+    },
+    "inh": 3.0,
+    "new": 1.4,
+    "work": 10334,
+    "learn": 186,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g3",
+    "g": 3,
+    "score": 14.2,
+    "rival": 12.0,
+    "never": 7.0,
+    "step": {
+     "points": -3.29,
+     "ci": [
+      -4.95,
+      -1.58
+     ],
+     "better_in": 12,
+     "of": 48
+    },
+    "verdict": "worse than parent",
+    "vs": {
+     "points": 2.21,
+     "ci": [
+      0.83,
+      3.57
+     ],
+     "better_in": 34,
+     "of": 48,
+     "work_vs_rival": -90
+    },
+    "inh": 4.1,
+    "new": 1.1,
+    "work": 10746,
+    "learn": 249,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g4",
+    "g": 4,
+    "score": 13.2,
+    "rival": 12.4,
+    "never": 7.4,
+    "step": {
+     "points": -0.93,
+     "ci": [
+      -2.34,
+      0.45
+     ],
+     "better_in": 21,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 0.8,
+     "ci": [
+      -0.6,
+      2.21
+     ],
+     "better_in": 22,
+     "of": 48,
+     "work_vs_rival": 192
+    },
+    "inh": 4.9,
+    "new": 1.0,
+    "work": 10926,
+    "learn": 308,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g5",
+    "g": 5,
+    "score": 11.9,
+    "rival": 13.2,
+    "never": 7.6,
+    "step": {
+     "points": -1.38,
+     "ci": [
+      -2.61,
+      -0.09
+     ],
+     "better_in": 19,
+     "of": 48
+    },
+    "verdict": "worse than parent",
+    "vs": {
+     "points": -1.36,
+     "ci": [
+      -2.62,
+      -0.04
+     ],
+     "better_in": 15,
+     "of": 48,
+     "work_vs_rival": 419
+    },
+    "inh": 5.5,
+    "new": 0.8,
+    "work": 11118,
+    "learn": 362,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g6",
+    "g": 6,
+    "score": 11.5,
+    "rival": 12.2,
+    "never": 8.1,
+    "step": {
+     "points": -0.42,
+     "ci": [
+      -1.66,
+      0.84
+     ],
+     "better_in": 20,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -0.74,
+     "ci": [
+      -1.78,
+      0.31
+     ],
+     "better_in": 21,
+     "of": 48,
+     "work_vs_rival": 414
+    },
+    "inh": 5.9,
+    "new": 0.9,
+    "work": 11272,
+    "learn": 416,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-DRIFT-g7",
+    "g": 7,
+    "score": 11.5,
+    "rival": 12.1,
+    "never": 7.8,
+    "step": {
+     "points": 0.0,
+     "ci": [
+      -1.1,
+      1.1
+     ],
+     "better_in": 24,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -0.67,
+     "ci": [
+      -1.94,
+      0.62
+     ],
+     "better_in": 21,
+     "of": 48,
+     "work_vs_rival": 481
+    },
+    "inh": 6.3,
+    "new": 0.8,
+    "work": 11300,
+    "learn": 468,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   }
+  ],
+  "late_minus_early": {
+   "points": -0.76,
+   "ci": [
+    -1.75,
+    0.23
+   ],
+   "better_in": 21,
+   "of": 48
+  },
+  "total": {
+   "points": -2.22,
+   "ci": [
+    -3.86,
+    -0.54
+   ],
+   "better_in": 17,
+   "of": 48
+  }
+ },
+ "SWITCH": {
+  "name": "All hidden rules are replaced each generation",
+  "gens": [
+   {
+    "id": "CIE1-SWITCH-g0",
+    "g": 0,
+    "score": 13.5,
+    "rival": 14.1,
+    "never": 7.9,
+    "step": null,
+    "verdict": null,
+    "vs": {
+     "points": -0.59,
+     "ci": [
+      -1.67,
+      0.43
+     ],
+     "better_in": 23,
+     "of": 48,
+     "work_vs_rival": 30
+    },
+    "inh": 0.0,
+    "new": 1.7,
+    "work": 10653,
+    "learn": 72,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g1",
+    "g": 1,
+    "score": 10.1,
+    "rival": 12.4,
+    "never": 7.7,
+    "step": {
+     "points": -3.4,
+     "ci": [
+      -5.49,
+      -1.38
+     ],
+     "better_in": 15,
+     "of": 48
+    },
+    "verdict": "worse than parent",
+    "vs": {
+     "points": -2.34,
+     "ci": [
+      -3.17,
+      -1.53
+     ],
+     "better_in": 10,
+     "of": 48,
+     "work_vs_rival": 271
+    },
+    "inh": 1.6,
+    "new": 1.7,
+    "work": 11036,
+    "learn": 115,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g2",
+    "g": 2,
+    "score": 10.0,
+    "rival": 11.6,
+    "never": 7.8,
+    "step": {
+     "points": -0.06,
+     "ci": [
+      -1.51,
+      1.41
+     ],
+     "better_in": 23,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -1.52,
+     "ci": [
+      -2.32,
+      -0.62
+     ],
+     "better_in": 10,
+     "of": 48,
+     "work_vs_rival": 212
+    },
+    "inh": 2.9,
+    "new": 1.8,
+    "work": 11033,
+    "learn": 162,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g3",
+    "g": 3,
+    "score": 8.8,
+    "rival": 11.0,
+    "never": 6.5,
+    "step": {
+     "points": -1.24,
+     "ci": [
+      -3.24,
+      0.82
+     ],
+     "better_in": 20,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -2.17,
+     "ci": [
+      -3.25,
+      -1.14
+     ],
+     "better_in": 12,
+     "of": 48,
+     "work_vs_rival": 354
+    },
+    "inh": 4.2,
+    "new": 1.9,
+    "work": 11206,
+    "learn": 212,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g4",
+    "g": 4,
+    "score": 8.0,
+    "rival": 11.2,
+    "never": 6.6,
+    "step": {
+     "points": -0.83,
+     "ci": [
+      -2.51,
+      0.77
+     ],
+     "better_in": 22,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -3.21,
+     "ci": [
+      -4.3,
+      -2.2
+     ],
+     "better_in": 10,
+     "of": 48,
+     "work_vs_rival": 512
+    },
+    "inh": 5.4,
+    "new": 1.5,
+    "work": 11338,
+    "learn": 262,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g5",
+    "g": 5,
+    "score": 8.8,
+    "rival": 11.4,
+    "never": 6.9,
+    "step": {
+     "points": 0.82,
+     "ci": [
+      -0.81,
+      2.36
+     ],
+     "better_in": 26,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -2.66,
+     "ci": [
+      -3.66,
+      -1.6
+     ],
+     "better_in": 8,
+     "of": 48,
+     "work_vs_rival": 468
+    },
+    "inh": 6.0,
+    "new": 1.4,
+    "work": 11232,
+    "learn": 308,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g6",
+    "g": 6,
+    "score": 7.3,
+    "rival": 10.9,
+    "never": 5.5,
+    "step": {
+     "points": -1.44,
+     "ci": [
+      -2.99,
+      0.18
+     ],
+     "better_in": 18,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -3.53,
+     "ci": [
+      -4.8,
+      -2.43
+     ],
+     "better_in": 9,
+     "of": 48,
+     "work_vs_rival": 589
+    },
+    "inh": 6.5,
+    "new": 1.1,
+    "work": 11458,
+    "learn": 352,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-SWITCH-g7",
+    "g": 7,
+    "score": 7.7,
+    "rival": 10.4,
+    "never": 6.0,
+    "step": {
+     "points": 0.36,
+     "ci": [
+      -0.86,
+      1.58
+     ],
+     "better_in": 26,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -2.72,
+     "ci": [
+      -3.83,
+      -1.64
+     ],
+     "better_in": 11,
+     "of": 48,
+     "work_vs_rival": 621
+    },
+    "inh": 6.9,
+    "new": 0.9,
+    "work": 11500,
+    "learn": 390,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   }
+  ],
+  "late_minus_early": {
+   "points": 1.48,
+   "ci": [
+    0.59,
+    2.34
+   ],
+   "better_in": 32,
+   "of": 48
+  },
+  "total": {
+   "points": -5.78,
+   "ci": [
+    -7.59,
+    -3.97
+   ],
+   "better_in": 8,
+   "of": 48
+  }
+ },
+ "FLAT": {
+  "name": "Tasks share nothing",
+  "gens": [
+   {
+    "id": "CIE1-FLAT-g0",
+    "g": 0,
+    "score": 19.3,
+    "rival": 19.7,
+    "never": 23.4,
+    "step": null,
+    "verdict": null,
+    "vs": {
+     "points": -0.42,
+     "ci": [
+      -1.35,
+      0.49
+     ],
+     "better_in": 23,
+     "of": 48,
+     "work_vs_rival": 60
+    },
+    "inh": 0.0,
+    "new": 0.7,
+    "work": 10501,
+    "learn": 73,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g1",
+    "g": 1,
+    "score": 18.5,
+    "rival": 18.9,
+    "never": 22.4,
+    "step": {
+     "points": -0.81,
+     "ci": [
+      -2.03,
+      0.35
+     ],
+     "better_in": 21,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": -0.4,
+     "ci": [
+      -1.39,
+      0.55
+     ],
+     "better_in": 17,
+     "of": 48,
+     "work_vs_rival": 48
+    },
+    "inh": 0.4,
+    "new": 1.4,
+    "work": 10536,
+    "learn": 114,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g2",
+    "g": 2,
+    "score": 19.9,
+    "rival": 19.7,
+    "never": 23.0,
+    "step": {
+     "points": 1.39,
+     "ci": [
+      0.41,
+      2.43
+     ],
+     "better_in": 26,
+     "of": 48
+    },
+    "verdict": "better than parent",
+    "vs": {
+     "points": 0.15,
+     "ci": [
+      -0.72,
+      1.01
+     ],
+     "better_in": 24,
+     "of": 48,
+     "work_vs_rival": 22
+    },
+    "inh": 1.3,
+    "new": 1.5,
+    "work": 10489,
+    "learn": 163,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g3",
+    "g": 3,
+    "score": 20.6,
+    "rival": 20.1,
+    "never": 23.4,
+    "step": {
+     "points": 0.73,
+     "ci": [
+      -0.52,
+      2.09
+     ],
+     "better_in": 22,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 0.49,
+     "ci": [
+      -0.41,
+      1.38
+     ],
+     "better_in": 24,
+     "of": 48,
+     "work_vs_rival": 89
+    },
+    "inh": 2.5,
+    "new": 1.6,
+    "work": 10508,
+    "learn": 229,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g4",
+    "g": 4,
+    "score": 20.4,
+    "rival": 19.4,
+    "never": 22.9,
+    "step": {
+     "points": -0.16,
+     "ci": [
+      -1.29,
+      1.02
+     ],
+     "better_in": 21,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 1.07,
+     "ci": [
+      0.25,
+      1.92
+     ],
+     "better_in": 28,
+     "of": 48,
+     "work_vs_rival": 136
+    },
+    "inh": 3.5,
+    "new": 1.8,
+    "work": 10615,
+    "learn": 302,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g5",
+    "g": 5,
+    "score": 20.8,
+    "rival": 20.0,
+    "never": 23.6,
+    "step": {
+     "points": 0.38,
+     "ci": [
+      -0.9,
+      1.65
+     ],
+     "better_in": 25,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 0.78,
+     "ci": [
+      -0.11,
+      1.68
+     ],
+     "better_in": 25,
+     "of": 48,
+     "work_vs_rival": 219
+    },
+    "inh": 4.6,
+    "new": 1.4,
+    "work": 10621,
+    "learn": 381,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g6",
+    "g": 6,
+    "score": 21.0,
+    "rival": 19.8,
+    "never": 23.5,
+    "step": {
+     "points": 0.16,
+     "ci": [
+      -1.06,
+      1.34
+     ],
+     "better_in": 23,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 1.21,
+     "ci": [
+      0.3,
+      2.1
+     ],
+     "better_in": 30,
+     "of": 48,
+     "work_vs_rival": 242
+    },
+    "inh": 5.3,
+    "new": 1.6,
+    "work": 10658,
+    "learn": 463,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   },
+   {
+    "id": "CIE1-FLAT-g7",
+    "g": 7,
+    "score": 21.0,
+    "rival": 19.4,
+    "never": 23.6,
+    "step": {
+     "points": 0.05,
+     "ci": [
+      -1.19,
+      1.31
+     ],
+     "better_in": 22,
+     "of": 48
+    },
+    "verdict": "no clear change",
+    "vs": {
+     "points": 1.58,
+     "ci": [
+      0.99,
+      2.19
+     ],
+     "better_in": 32,
+     "of": 48,
+     "work_vs_rival": 372
+    },
+    "inh": 6.1,
+    "new": 1.3,
+    "work": 10829,
+    "learn": 545,
+    "labels": [
+     "PROPOSED",
+     "EXPERIMENTAL"
+    ]
+   }
+  ],
+  "late_minus_early": {
+   "points": -0.24,
+   "ci": [
+    -0.82,
+    0.34
+   ],
+   "better_in": 21,
+   "of": 48
+  },
+  "total": {
+   "points": 1.73,
+   "ci": [
+    0.69,
+    2.8
+   ],
+   "better_in": 28,
+   "of": 48
+  }
+ }
+}

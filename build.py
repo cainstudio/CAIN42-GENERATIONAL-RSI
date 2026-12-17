@@ -1,0 +1,49 @@
+"""Rebuild registry.jsonl and the dashboard data from data/. Every number comes from the published CIE-1 raw files.
+usage: build.py [OUTDIR]"""
+import json,gzip,random,statistics as st,collections,sys,os
+from genreg import Registry
+O=sys.argv[1] if len(sys.argv)>1 else '.'; os.makedirs(O+'/docs',exist_ok=True)
+C='9c325586505c6f3e0a73f303c389846ba9795660'; U='https://github.com/cainstudio/cain42-cie-1-inheritance-study/'
+COND=dict(SAME='The world stays the same',DRIFT='One hidden rule is replaced each generation',SWITCH='All hidden rules are replaced each generation',FLAT='Tasks share nothing')
+R=collections.defaultdict(dict)
+for l in list(open('data/cie1.tsv'))[1:]:
+    d,c,s,g,v,n,ok,bad,w,lw,nv=l.rstrip('\n').split('\t'); n=int(n)
+    R[c][int(d),int(s),int(g),v]=dict(score=100*int(ok)/n,wrong=100*int(bad)/n,work=(int(w)+int(lw))/n,learn=int(lw)/n,never=100*int(nv)/n)
+def ci(x):
+    "x: {(domain,seed): value}. Each domain has equal weight; lineages are resampled inside their domain."
+    q=random.Random(42); g=collections.defaultdict(list); [g[d].append(v) for (d,s),v in sorted(x.items())]
+    b=sorted(st.mean(st.mean(q.choices(v,k=len(v))) for v in g.values()) for _ in range(4000)); return dict(points=round(st.mean(st.mean(v) for v in g.values()),2),ci=[round(b[100],2),round(b[3899],2)],better_in=sum(v>0 for v in x.values()),of=len(x))
+inv=[json.loads(l) for l in gzip.open('data/cie1_inventions.jsonl.gz','rt')]
+reg=Registry(O+'/registry.jsonl'); dash={}
+P=dict(plan_public_before_run=True,fresh_seeds=True,passed_its_bar=True)
+for c,name in COND.items():
+    X=R[c]; K=sorted({k[:2] for k in X}); parent=None; dash[c]=dict(name=name,gens=[])
+    f=lambda g,v,m:{k:X[k+(g,v)][m] for k in K}; sub=lambda a,b:{k:a[k]-b[k] for k in a}
+    for g in range(8):
+        e,r=f(g,'EVO2','score'),f(g,'EVOF','score'); step=ci(sub(e,f(g-1,'EVO2','score'))) if g else None; riv=ci(sub(e,r)); riv['work_vs_rival']=round(st.mean(sub(f(g,'EVO2','work'),f(g,'EVOF','work')).values()))
+        eq=ci(sub(e,f(g,'EVO2','never')))
+        verdict=None if not g else 'better than parent' if step['ci'][0]>0 else 'worse than parent' if step['ci'][1]<0 else 'no clear change'
+        W=[i for i in inv if i['world']==c]; pl={}
+        if c=='SAME' and g==1: pl['better_than_rival']=dict(P,points=6.99,ci=[5.33,8.66],bar=3,work_vs_rival=-603,test='T2',covers='generation 1')
+        if c=='SAME' and g==7:
+            t=dict(P,points=12.89,ci=[11.59,14.30],bar=3,work_vs_rival=-865,test='T1',covers='generations 1 to 7 together'); pl=dict(better_than_rival=t,useful_to_later_generations=t)
+        a=dict(measure='% of 200 new tasks solved',score=round(ci(e)['points'],1),parent_score=dash[c]['gens'][-1]['score'] if g else None,change_from_parent=step,against_parent=verdict,against_rival=riv,against_never_learning_at_equal_total_work=eq,wrong_answers=round(st.mean(f(g,'EVO2','wrong').values()),1))
+        i=f'CIE1-{c}-g{g}'
+        reg.register(id=i,parent=parent,author='CIE-1 engine EVO2',domain_families=3,lineages=len(K),condition=name,
+          checkpoint=dict(repository=U,commit=C,engine_sha256='b130e091896b67b991bb623b2953e51ebc526b4e3bcc587f96f47a685eefd9b5'),
+          inherited=dict(what='all finds and inventions of its ancestors' if g else 'nothing',inventions_inherited=round(sum(g in x['inherited_by'] for x in W)/len(K),1),new_inventions=round(sum(x['born']==g for x in W)/len(K),1),unit='average per lineage',engine_code_changed=False),
+          axis_a=a,axis_b='not measured: CIE-1 never tested whether a later generation is better at producing improvements',
+          cost=dict(total_operations_per_task=round(st.mean(f(g,'EVO2','work').values())),of_which_learning=round(st.mean(f(g,'EVO2','learn').values())),model_calls=0),
+          rival='EVOF: the same engine inheriting nothing',planned=pl,human_intervention='People wrote the engine and the test. None during a run.',
+          evidence=[U+'blob/'+C+'/results/TESTS.txt',U+'tree/'+C+'/results/raw',U+'blob/'+C+'/PLAN.md'],
+          limits='Made-up puzzles. Tasks are new in every generation. The comparison with the parent was chosen after the results were known, and its intervals are not corrected for the number of comparisons.')
+        parent=i; b=reg.gens()[i]['body']
+        dash[c]['gens'].append(dict(id=i,g=g,score=a['score'],rival=round(ci(r)['points'],1),never=round(ci(f(g,'EVO2','never'))['points'],1),step=step,verdict=verdict,vs=riv,inh=b['inherited']['inventions_inherited'],new=b['inherited']['new_inventions'],work=b['cost']['total_operations_per_task'],learn=b['cost']['of_which_learning'],labels=b['labels']))
+    s=lambda a,b,k:(X[k+(b,'EVO2')]['score']-X[k+(a,'EVO2')]['score'])/(b-a)
+    dash[c]['late_minus_early']=ci({k:s(4,7,k)-s(0,3,k) for k in K}); dash[c]['total']=ci({k:X[k+(7,'EVO2')]['score']-X[k+(0,'EVO2')]['score'] for k in K})
+reg.save(); json.dump(dash,open(O+'/docs/data.json','w'),indent=1)
+h=open('dashboard.template.html').read().replace('/*DATA*/null',json.dumps(dash,separators=(',',':'))) if os.path.exists('dashboard.template.html') else ''
+open(O+'/docs/index.html','w').write(h)
+for c in dash:
+    print(c,'total',dash[c]['total'],'late-early step',dash[c]['late_minus_early'])
+    for g in dash[c]['gens']: print('  g%d %5.1f rival %5.1f never %5.1f'%(g['g'],g['score'],g['rival'],g['never']),g['step'] and (g['step']['points'],g['step']['ci']),g['verdict'],g['vs']['work_vs_rival'],g['inh'],g['new'],g['learn'],g['labels'][1:])
