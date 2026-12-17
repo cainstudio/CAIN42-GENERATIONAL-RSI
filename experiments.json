@@ -1,0 +1,574 @@
+[
+ {
+  "id": "CIE-1",
+  "question": "Does inheriting what earlier generations learned help, and repay its cost?",
+  "repository": "https://github.com/cainstudio/cain42-cie-1-inheritance-study",
+  "commit": "9c325586505c6f3e0a73f303c389846ba9795660",
+  "state": "COMPLETE",
+  "seeds": "1001 to 1016 in three puzzle types, four conditions (192 lineages)",
+  "baseline": "The same engine inheriting nothing, and never learning at equal total work",
+  "protected": "New seeds. One puzzle type (grids) never run in development",
+  "compute": "Search steps counted per task, learning included. About 41 processor seconds per lineage",
+  "made_by": "AI agents (Claude). No human choice during runs",
+  "hypotheses": [
+   {
+    "id": "CIE1-T1",
+    "says": "Inheritance helps",
+    "comparison": "EVO2 - EVOF",
+    "condition": "SAME",
+    "pass_mark": 3.0,
+    "predicted": "pass",
+    "points": 12.89,
+    "ci": [
+     11.59,
+     14.3
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T2",
+    "says": "First handover",
+    "comparison": "T1 in generation 1 alone",
+    "condition": "SAME",
+    "pass_mark": 3.0,
+    "predicted": "pass",
+    "points": 6.99,
+    "ci": [
+     5.33,
+     8.66
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T3",
+    "says": "Repays its cost",
+    "comparison": "EVO2 - NEVER at equal total work",
+    "condition": "SAME",
+    "pass_mark": 3.0,
+    "predicted": "pass",
+    "points": 18.88,
+    "ci": [
+     17.44,
+     20.38
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T4",
+    "says": "Unseen domain, inheritance",
+    "comparison": "T1 on grids alone",
+    "condition": "SAME",
+    "pass_mark": 3.0,
+    "predicted": "pass",
+    "points": 14.82,
+    "ci": [
+     12.7,
+     17.21
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T5",
+    "says": "Unseen domain, cost",
+    "comparison": "T3 on grids alone",
+    "condition": "SAME",
+    "pass_mark": 3.0,
+    "predicted": "pass",
+    "points": 21.72,
+    "ci": [
+     19.17,
+     24.51
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T6",
+    "says": "Finished inventions are worth inheriting",
+    "comparison": "HAND - SHAPEF",
+    "condition": "SAME",
+    "pass_mark": 2.0,
+    "predicted": "pass",
+    "points": 10.01,
+    "ci": [
+     8.96,
+     11.09
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T7",
+    "says": "Inventions help",
+    "comparison": "EVO2 - GUARD",
+    "condition": "SAME",
+    "pass_mark": 2.0,
+    "predicted": "pass",
+    "points": 5.35,
+    "ci": [
+     4.07,
+     6.69
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T8",
+    "says": "Choosing per task beats always inheriting",
+    "comparison": "EVO2 - SHAPE",
+    "condition": "mean of 4",
+    "pass_mark": 2.0,
+    "predicted": "fail",
+    "points": 1.68,
+    "ci": [
+     1.28,
+     2.1
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "CIE1-T9",
+    "says": "Second order",
+    "comparison": "META2 - EVO2",
+    "condition": "mean of 4",
+    "pass_mark": 1.0,
+    "predicted": "fail",
+    "points": 0.28,
+    "ci": [
+     -0.06,
+     0.62
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "CIE1-T10",
+    "says": "Gain still rises after generation 2",
+    "comparison": "slope of EVO2 - EVOF over generations 2 to 7",
+    "condition": "SAME",
+    "pass_mark": 0.5,
+    "predicted": "unsure",
+    "points": 1.35,
+    "ci": [
+     0.99,
+     1.71
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "CIE1-T11",
+    "says": "No harm when nothing is shared",
+    "comparison": "EVO2 - NEVER at equal total work",
+    "condition": "FLAT",
+    "pass_mark": -1.0,
+    "predicted": "fail",
+    "points": -2.88,
+    "ci": [
+     -3.18,
+     -2.58
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "CIE1-T12",
+    "says": "Helps find something new",
+    "comparison": "share of brand-new blocks, inherited by nobody, invented whole in their first generation: EVO2 - EVOF",
+    "condition": "DRIFT",
+    "pass_mark": 5.0,
+    "predicted": "fail",
+    "points": -7.44,
+    "ci": [
+     -10.71,
+     -4.17
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "CIE1-T13",
+    "says": "Finished inventions survive change",
+    "comparison": "HAND - SHAPEF",
+    "condition": "DRIFT",
+    "pass_mark": 2.0,
+    "predicted": "pass",
+    "points": 4.75,
+    "ci": [
+     3.97,
+     5.52
+    ],
+    "outcome": "SUPPORTED"
+   }
+  ]
+ },
+ {
+  "id": "UNIFIED-LOOP",
+  "question": "Does joining search, learning, invention and inheritance beat the parts?",
+  "repository": "https://github.com/cainstudio/cain42-unified-loop-demo",
+  "commit": "d4e4df1badbc9709238f9089b7c8c562a56b6cc4",
+  "state": "COMPLETE",
+  "seeds": "101 to 124",
+  "baseline": "Each part alone, and blind search with the same limit or three times the work",
+  "protected": "New seeds",
+  "compute": "222 processor seconds in all",
+  "made_by": "AI agent (Claude). No human choice during runs",
+  "hypotheses": [
+   {
+    "id": "LOOP-T1",
+    "says": "FULL beats BLIND on lists",
+    "comparison": "FULL beats BLIND (lists)",
+    "condition": "made-up lists and text",
+    "pass_mark": 5.0,
+    "predicted": "pass",
+    "points": 35.0,
+    "ci": [
+     27.0,
+     42.9
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "LOOP-T2a",
+    "says": "FULL beats LEARN",
+    "comparison": "FULL beats LEARN (lists)",
+    "condition": "made-up lists and text",
+    "pass_mark": 3.0,
+    "predicted": "unsure",
+    "points": 0.7,
+    "ci": [
+     -3.3,
+     4.9
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "LOOP-T2b",
+    "says": "FULL beats INVENT",
+    "comparison": "FULL beats INVENT (lists)",
+    "condition": "made-up lists and text",
+    "pass_mark": 3.0,
+    "predicted": "pass",
+    "points": 16.0,
+    "ci": [
+     8.4,
+     24.4
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "LOOP-T3",
+    "says": "FULL beats FORGET",
+    "comparison": "FULL beats FORGET (lists)",
+    "condition": "made-up lists and text",
+    "pass_mark": 5.0,
+    "predicted": "pass",
+    "points": 18.1,
+    "ci": [
+     12.6,
+     24.0
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "LOOP-T4",
+    "says": "TRANSFER beats FRESH on text",
+    "comparison": "TRANSFER beats FRESH (text)",
+    "condition": "made-up lists and text",
+    "pass_mark": 5.0,
+    "predicted": "pass",
+    "points": 26.0,
+    "ci": [
+     16.9,
+     36.8
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "LOOP-T5",
+    "says": "UNRELATED+DOUBT beats UNRELATED",
+    "comparison": "UNRELATED+DOUBT beats UNRELATED (text)",
+    "condition": "made-up lists and text",
+    "pass_mark": 5.0,
+    "predicted": "pass",
+    "points": 22.9,
+    "ci": [
+     9.2,
+     37.1
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "LOOP-T6",
+    "says": "TRANSFER+DOUBT is less than 5 points below TRANSFER",
+    "comparison": "TRANSFER+DOUBT loses under 5 points to TRANSFER (text)",
+    "condition": "made-up lists and text",
+    "pass_mark": -5.0,
+    "predicted": "pass",
+    "points": 0.4,
+    "ci": [
+     -2.2,
+     3.4
+    ],
+    "outcome": "SUPPORTED"
+   }
+  ]
+ },
+ {
+  "id": "V13",
+  "question": "Can the system discover rules that make its search better, and carry them to new domains?",
+  "repository": "https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer",
+  "commit": "3f47e40",
+  "state": "COMPLETE, CORRECTED BY A LATER AUDIT",
+  "seeds": "101 to 120",
+  "baseline": "Search without duplicate removal. A later audit found this rival too weak",
+  "protected": "New seeds, but the same 78 handwritten tasks in each",
+  "compute": "Grid result used 1.91 times the work of its rival",
+  "made_by": "AI agents",
+  "correction": "With a fair rival at equal total work no advantage was shown in any of the three domains: https://github.com/cainstudio/cain42-v13-fair-baseline-audit",
+  "hypotheses": [
+   {
+    "id": "V13-H1",
+    "says": "str g3 vs g0 eq",
+    "comparison": "G3_IMPROVED_DISC − G0_EQ_LEDGER_G3",
+    "condition": "StrEditDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 36.49,
+    "ci": [
+     33.32,
+     39.27
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "V13-H2",
+    "says": "str g5 vs g0 eq",
+    "comparison": "G5_COMPOUND − G0_EQ_LEDGER_G5",
+    "condition": "StrEditDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 19.77,
+    "ci": [
+     16.6,
+     22.78
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "V13-H3",
+    "says": "str g3 vs g2 flat",
+    "comparison": "G3_IMPROVED_DISC − G2_FLAT_LIB",
+    "condition": "StrEditDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 15.77,
+    "ci": [
+     11.02,
+     20.56
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "V13-H4",
+    "says": "str g5 vs random",
+    "comparison": "G5_COMPOUND − RANDOM_CTRL",
+    "condition": "StrEditDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 22.67,
+    "ci": [
+     18.97,
+     26.36
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "V13-H5",
+    "says": "str g5 vs hand",
+    "comparison": "G5_COMPOUND − HAND_BASELINE",
+    "condition": "StrEditDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 9.65,
+    "ci": [
+     7.42,
+     11.68
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "V13-H6",
+    "says": "str g5 vs g4 compound",
+    "comparison": "G5_COMPOUND − G4_META_EVAL",
+    "condition": "StrEditDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": -0.37,
+    "ci": [
+     -1.39,
+     0.56
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "V13-H7",
+    "says": "grid g6 vs g0 eq",
+    "comparison": "G6_ZERO_SHOT − G0_EQ_LEDGER_G6",
+    "condition": "Grid2DDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 12.5,
+    "ci": [
+     10.11,
+     15.0
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "V13-H8",
+    "says": "grid g6 vs random",
+    "comparison": "G6_ZERO_SHOT − RANDOM_CTRL",
+    "condition": "Grid2DDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 15.0,
+    "ci": [
+     12.16,
+     17.84
+    ],
+    "outcome": "SUPPORTED"
+   },
+   {
+    "id": "V13-H9",
+    "says": "logic g6 vs g0 eq",
+    "comparison": "G6_ZERO_SHOT − G0_EQ_LEDGER_G6",
+    "condition": "LogicCircDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 3.75,
+    "ci": [
+     2.05,
+     5.57
+    ],
+    "outcome": "NOT SUPPORTED"
+   },
+   {
+    "id": "V13-H10",
+    "says": "logic meta eval vs naive",
+    "comparison": "G6_ZERO_SHOT − G6_NO_META_EVAL",
+    "condition": "LogicCircDSL",
+    "pass_mark": null,
+    "predicted": null,
+    "points": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "outcome": "NOT SUPPORTED"
+   }
+  ]
+ },
+ {
+  "id": "RSI-LINEAGE-1-2B",
+  "question": "Does a mechanism that is perfect in development work on protected tasks?",
+  "repository": "https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14",
+  "commit": "f8a489eb4f759dca6f5175414a27585fe793391d",
+  "state": "COMPLETE",
+  "seeds": "two lineages, generations 0 to 2",
+  "baseline": "The simple starting engine: 0.625 on protected tasks",
+  "protected": "Task families not used in development",
+  "compute": "About 100 million steps a generation at most",
+  "made_by": "AI agents",
+  "hypotheses": [
+   {
+    "id": "L1-2B",
+    "says": "The chosen mechanism beats the starting engine on protected tasks",
+    "comparison": "DISCOVERED - G0_BASELINE",
+    "condition": "protected families",
+    "pass_mark": null,
+    "predicted": null,
+    "points": -50.0,
+    "ci": null,
+    "outcome": "NOT SUPPORTED"
+   }
+  ]
+ },
+ {
+  "id": "IMPROVER-1",
+  "question": "Does an improver that improved itself make better improvers?",
+  "repository": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
+  "commit": "beeec93",
+  "state": "RUNNING",
+  "seeds": "24 new lineages",
+  "baseline": "The original improver, from the same start and with the same compute",
+  "protected": "Sealed task kinds",
+  "compute": "Matched between arms",
+  "made_by": "AI agents; scored by two separate sessions",
+  "hypotheses": [
+   {
+    "id": "IMP1-P1",
+    "says": "The evolved improver makes better improvers",
+    "predicted": "fail",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-P2",
+    "says": "Improving itself is what mattered",
+    "predicted": "fail",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-S1",
+    "says": "It is better at improving solvers",
+    "predicted": "pass",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-S2",
+    "says": "So it is on sealed kinds of task",
+    "predicted": "pass",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-S3",
+    "says": "The improvers it makes are better on sealed kinds",
+    "predicted": "fail",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-S4",
+    "says": "Improving itself beats being improved by the original",
+    "predicted": "unsure",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-S5",
+    "says": "Later generations still add",
+    "predicted": "fail",
+    "outcome": "RUNNING"
+   },
+   {
+    "id": "IMP1-S6",
+    "says": "It beats the original given all the compute",
+    "predicted": "fail",
+    "outcome": "RUNNING"
+   }
+  ]
+ },
+ {
+  "id": "COMMON-CORE",
+  "question": "On outside puzzles, does one joined engine beat its parts?",
+  "repository": "https://github.com/cainstudio/cain42-common-core",
+  "commit": "8b58e36",
+  "state": "DEVELOPMENT ONLY, FINAL TEST NOT RUN",
+  "seeds": "685 development tasks; 727 final tasks untouched",
+  "baseline": "Each part alone",
+  "protected": "Final tasks not run. They are public, so the AI that wrote the engine may have seen them",
+  "compute": "Same limit for all four versions",
+  "made_by": "AI agent (Claude)",
+  "development_result": "64 solved with neither part, 78 and 77 with one, 90 with both",
+  "hypotheses": []
+ },
+ {
+  "id": "AXIS-B-HARNESS",
+  "question": "From the same start, does a child generation improve a system better than its parent does?",
+  "repository": null,
+  "commit": null,
+  "state": "IMPLEMENTED, DEVELOPMENT ONLY, NO RESULT",
+  "hypotheses": []
+ }
+]

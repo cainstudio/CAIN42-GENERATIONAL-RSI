@@ -19,3 +19,5 @@
 | 13. What failed? | Inheriting trust in the learning methods (T9); learning when tasks share nothing (T11); inheriting to find something brand new (T12, -7.4) |
 | 14. What blocked generalisation? | Probably old inventions still taking up search after the rules changed (not tested separately). Inheritance stopped paying back from generation 5 with one change a generation, and at once when everything changed |
 | 15. What should come next? | Test axis B: let a parent's improver and a child's improver work on the same start with equal compute. IMPROVER-1 is the first such test |
+
+See also [learning cost](LEARNING_COST.md) and [all hypotheses](experiments.json).

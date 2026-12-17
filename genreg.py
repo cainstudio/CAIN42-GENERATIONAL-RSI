@@ -31,6 +31,26 @@ def labels(e):
     if 'RSI-QUALIFIED' in out and 'INHERITANCE-QUALIFIED' in out and p.get('successive_generations_better_on_both_axes',0)>=3: out.append('COMPOUNDING-QUALIFIED')
     if e.get('outside_replication'): out.append('INDEPENDENTLY REPLICATED')
     return out
+# Rules 2 (17 December 2026): the twelve labels. Entries made under rules 1 keep their labels; a "relabel" event adds these.
+NEEDS={'TASK-IMPROVEMENT-QUALIFIED':'better_than_rival','TRANSFER-QUALIFIED':'carried_to_unfamiliar_family','INHERITANCE-QUALIFIED':'useful_to_later_generations',
+ 'COMPUTE-EFFICIENCY-QUALIFIED':'beats_never_learning_at_equal_total_work','RSI-IMPROVEMENT-QUALIFIED':'editor_beats_original_from_same_start','META-IMPROVEMENT-QUALIFIED':'improver_better_at_improving_improvers'}
+def labels2(e,extra=()):
+    """{label: what earned it}. extra: planned tests added later by "measure" events."""
+    p=dict(e.get('planned',{})); [p.update(x) for x in extra]; out={'PROPOSED':'registered with a parent, costs and limits'}
+    c=e['checkpoint']
+    if isinstance(c,dict) and c.get('commit'): out['IMPLEMENTED']='code at commit '+c['commit'][:10]
+    if isinstance(e['axis_a'],dict): out['EXPERIMENTAL']='axis A measured'
+    good=lambda t:ok(t) and t['plan_public_before_run'] and t['fresh_seeds'] and t['passed_its_bar'] and bool(t.get('evidence') or e['evidence'])
+    won={k:p[k] for k in NEEDS.values() if good(p.get(k))}
+    for k in ('editor_beats_original_from_same_start','improver_better_at_improving_improvers'):
+        if k in won and won[k].get('scored_by') in (None,'',e['author']): del won[k]
+    say=lambda t:f"{t.get('test','planned test')}, covering {t.get('covers','this generation')}"
+    if won: out['REPRODUCED']='passed on fresh seeds: '+say(next(iter(won.values())))
+    for l,k in NEEDS.items():
+        if k in won: out[l]=say(won[k])
+    if {'RSI-IMPROVEMENT-QUALIFIED','INHERITANCE-QUALIFIED'}<=set(out) and p.get('successive_generations_better_on_both_axes',0)>=3: out['COMPOUNDING-QUALIFIED']='better on both axes three generations in a row'
+    if e.get('outside_replication'): out['INDEPENDENTLY-REPLICATED']=str(e['outside_replication'])
+    return out
 class Registry:
     def __init__(s,path): s.path=path; s.ev=[]
     @classmethod
@@ -52,13 +72,26 @@ class Registry:
         if not g['evidence']: raise Refused('no evidence')
         for x in ('axis_a','axis_b'):
             if not isinstance(g[x],dict) and not str(g[x]).startswith(NM): raise Refused(x+' needs measurements or "not measured"')
-        g['parent_hash']=G[g['parent']]['hash'] if g['parent'] else None; g['labels']=labels(g); return s.add('generation',g)
+        g['parent_hash']=G[g['parent']]['hash'] if g['parent'] else None; g['rules']=2; g['labels']=labels2(g); return s.add('generation',g)
+    def extra(s,i,upto=None): return [e['body']['planned'] for e in s.ev[:upto] if e['kind']=='measure' and e['body']['id']==i]
+    def measure(s,i,planned,evidence):
+        """add a planned test to a registered generation; nothing already recorded changes"""
+        if i not in s.gens(): raise Refused('unknown generation')
+        if not evidence: raise Refused('no evidence')
+        have=dict(s.gens()[i]['body'].get('planned',{})); [have.update(x) for x in s.extra(i)]
+        if set(have)&set(planned): raise Refused('already measured; a correction needs a new generation entry')
+        return s.add('measure',dict(id=i,planned=planned,evidence=evidence))
+    def relabel(s,i):
+        if i not in s.gens(): raise Refused('unknown generation')
+        return s.add('relabel',dict(id=i,rules=2,labels=labels2(s.gens()[i]['body'],s.extra(i))))
+    def current(s,i):
+        L=[e['body']['labels'] for e in s.ev if e['kind']=='relabel' and e['body']['id']==i]; return list(L[-1] if L else s.gens()[i]['body']['labels'])
     def trusted(s): t=[e['body']['id'] for e in s.ev if e['kind'] in ('approve','rollback')]; return t[-1] if t else None
     def approve(s,i,person):
         g=s.gens().get(i)
         if not g: raise Refused('unknown generation')
         if not person.strip() or person==g['body']['author']: raise Refused('the author cannot approve its own generation')
-        if 'REPRODUCED' not in g['body']['labels']: raise Refused('not REPRODUCED')
+        if 'REPRODUCED' not in s.current(i): raise Refused('not REPRODUCED')
         return s.add('approve',dict(id=i,person=person))
     def rollback(s,i,person,why):
         if i not in [e['body']['id'] for e in s.ev if e['kind']=='approve']: raise Refused('never trusted before')
@@ -74,9 +107,15 @@ class Registry:
             try:
                 if e['kind']=='generation':
                     if b['parent_hash']!=(seen[b['parent']]['hash'] if b['parent'] else None): out.append(f"{b['id']}: wrong parent hash")
-                    if b['labels']!=labels(b): out.append(f"{b['id']}: labels do not follow from the measurements")
+                    if b['labels']!=(labels2(b) if b.get('rules')==2 else labels(b)): out.append(f"{b['id']}: labels do not follow from the measurements")
                     if b['id'] in seen: out.append(f"{b['id']}: registered twice")
                     seen[b['id']]=dict(hash=e['hash'],**{k:b[k] for k in ('author','labels')})
+                elif e['kind']=='measure':
+                    seen[b['id']]
+                    if not b['evidence']: out.append(f'event {n}: no evidence')
+                elif e['kind']=='relabel':
+                    if b['labels']!=labels2(s.gens()[b['id']]['body'],s.extra(b['id'],n)): out.append(f"event {n}: labels do not follow from the measurements")
+                    seen[b['id']]['labels']=list(b['labels'])
                 elif e['kind']=='approve':
                     g=seen[b['id']]; trust.append(b['id'])
                     if 'REPRODUCED' not in g['labels'] or b['person']==g['author'] or not b['person'].strip(): out.append(f'event {n}: approval not allowed')
@@ -92,7 +131,7 @@ def main(a):
     if P: print(*P,sep='\n'); print('FAIL'); return 1
     if c=='verify': print(len(r.gens()),'generations,',len(r.ev),'events, last hash',r.ev[-1]['hash']); print('trusted:',r.trusted() or 'none'); print('PASS')
     elif c=='show':
-        for i,e in r.gens().items(): b=e['body']; x=b['axis_a']; print(f"{i:16} parent {b['parent'] or '-':16} solves {x['score'] if isinstance(x,dict) else x}% | improving: {'measured' if isinstance(b['axis_b'],dict) else NM} | {', '.join(b['labels'])}")
+        for i,e in r.gens().items(): b=e['body']; x=b['axis_a']; print(f"{i:16} parent {b['parent'] or '-':16} solves {x['score'] if isinstance(x,dict) else x}% | improving: {'measured' if isinstance(b['axis_b'],dict) else NM} | {', '.join(r.current(i))}")
     elif c=='compare':
         x,y=(r.gens()[i]['body'] for i in a[2:4])
         for k in ('axis_a','axis_b','inherited','cost','labels'): print(k,'\n ',json.dumps(x[k],ensure_ascii=False),'\n ',json.dumps(y[k],ensure_ascii=False))

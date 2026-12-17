@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 414" role="img" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Lineage of eight generations in four conditions</title><rect width="1000" height="414" rx="10" fill="#0f1c2b"/>
+<text x="20" y="30" fill="#c3d0dd" font-size="14">The world stays the same</text>
+<rect x="20" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#ffffff" stroke-width="1.5"/><text x="75" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G0 · 13.1%</text><text x="75" y="80" text-anchor="middle" fill="#ffffff" font-size="12">start</text>
+<path d="M130 65H139" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="141" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#7fd1b9" stroke-width="1.5"/><text x="196" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G1 · 20.1%</text><text x="196" y="80" text-anchor="middle" fill="#7fd1b9" font-size="12">+ better</text>
+<path d="M251 65H260" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="262" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#7fd1b9" stroke-width="1.5"/><text x="317" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G2 · 23.2%</text><text x="317" y="80" text-anchor="middle" fill="#7fd1b9" font-size="12">+ better</text>
+<path d="M372 65H381" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="383" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="438" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G3 · 24.4%</text><text x="438" y="80" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M493 65H502" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="504" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#7fd1b9" stroke-width="1.5"/><text x="559" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G4 · 27.6%</text><text x="559" y="80" text-anchor="middle" fill="#7fd1b9" font-size="12">+ better</text>
+<path d="M614 65H623" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="625" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="680" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G5 · 28.1%</text><text x="680" y="80" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M735 65H744" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="746" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="801" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G6 · 29.0%</text><text x="801" y="80" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M856 65H865" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="867" y="38" width="110" height="54" rx="6" fill="#17283a" stroke="#7fd1b9" stroke-width="1.5"/><text x="922" y="61" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G7 · 30.4%</text><text x="922" y="80" text-anchor="middle" fill="#7fd1b9" font-size="12">+ better</text>
+<text x="20" y="126" fill="#c3d0dd" font-size="14">One hidden rule is replaced each generation</text>
+<rect x="20" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#ffffff" stroke-width="1.5"/><text x="75" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G0 · 13.7%</text><text x="75" y="176" text-anchor="middle" fill="#ffffff" font-size="12">start</text>
+<path d="M130 161H139" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="141" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#7fd1b9" stroke-width="1.5"/><text x="196" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G1 · 17.4%</text><text x="196" y="176" text-anchor="middle" fill="#7fd1b9" font-size="12">+ better</text>
+<path d="M251 161H260" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="262" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="317" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G2 · 17.5%</text><text x="317" y="176" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M372 161H381" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="383" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#f0a58f" stroke-width="1.5"/><text x="438" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G3 · 14.2%</text><text x="438" y="176" text-anchor="middle" fill="#f0a58f" font-size="12">− worse</text>
+<path d="M493 161H502" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="504" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="559" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G4 · 13.2%</text><text x="559" y="176" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M614 161H623" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="625" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#f0a58f" stroke-width="1.5"/><text x="680" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G5 · 11.9%</text><text x="680" y="176" text-anchor="middle" fill="#f0a58f" font-size="12">− worse</text>
+<path d="M735 161H744" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="746" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="801" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G6 · 11.5%</text><text x="801" y="176" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M856 161H865" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="867" y="134" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="922" y="157" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G7 · 11.5%</text><text x="922" y="176" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<text x="20" y="222" fill="#c3d0dd" font-size="14">All hidden rules are replaced each generation</text>
+<rect x="20" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#ffffff" stroke-width="1.5"/><text x="75" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G0 · 13.5%</text><text x="75" y="272" text-anchor="middle" fill="#ffffff" font-size="12">start</text>
+<path d="M130 257H139" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="141" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#f0a58f" stroke-width="1.5"/><text x="196" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G1 · 10.1%</text><text x="196" y="272" text-anchor="middle" fill="#f0a58f" font-size="12">− worse</text>
+<path d="M251 257H260" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="262" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="317" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G2 · 10.0%</text><text x="317" y="272" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M372 257H381" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="383" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="438" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G3 · 8.8%</text><text x="438" y="272" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M493 257H502" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="504" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="559" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G4 · 8.0%</text><text x="559" y="272" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M614 257H623" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="625" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="680" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G5 · 8.8%</text><text x="680" y="272" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M735 257H744" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="746" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="801" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G6 · 7.3%</text><text x="801" y="272" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M856 257H865" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="867" y="230" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="922" y="253" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G7 · 7.7%</text><text x="922" y="272" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<text x="20" y="318" fill="#c3d0dd" font-size="14">Tasks share nothing</text>
+<rect x="20" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#ffffff" stroke-width="1.5"/><text x="75" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G0 · 19.3%</text><text x="75" y="368" text-anchor="middle" fill="#ffffff" font-size="12">start</text>
+<path d="M130 353H139" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="141" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="196" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G1 · 18.5%</text><text x="196" y="368" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M251 353H260" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="262" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#7fd1b9" stroke-width="1.5"/><text x="317" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G2 · 19.9%</text><text x="317" y="368" text-anchor="middle" fill="#7fd1b9" font-size="12">+ better</text>
+<path d="M372 353H381" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="383" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="438" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G3 · 20.6%</text><text x="438" y="368" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M493 353H502" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="504" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="559" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G4 · 20.4%</text><text x="559" y="368" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M614 353H623" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="625" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="680" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G5 · 20.8%</text><text x="680" y="368" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M735 353H744" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="746" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="801" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G6 · 21.0%</text><text x="801" y="368" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+<path d="M856 353H865" stroke="#9fb3c8" stroke-width="2"/>
+<rect x="867" y="326" width="110" height="54" rx="6" fill="#17283a" stroke="#9fb3c8" stroke-width="1.5"/><text x="922" y="349" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">G7 · 21.0%</text><text x="922" y="368" text-anchor="middle" fill="#9fb3c8" font-size="12">= unclear</text>
+</svg>
